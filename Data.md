@@ -1,0 +1,1 @@
+The data used for training and testing the model are frames captured directly from the [Monterey Bay Aquarium's Live Shark Cam](https://youtu.be/K279u4daI-k). Such a frame could look something like this:
