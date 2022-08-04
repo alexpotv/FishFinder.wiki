@@ -1,0 +1,1 @@
+Information about the model's REST API
