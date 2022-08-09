@@ -1,1 +1,66 @@
-Information about the model's REST API
+The model used to perform the inference on frames from the live-stream can be interacted with via the REST API, according to the following documentation.
+
+# API
+
+## Health Check
+
+### Request
+
+GET `/health`
+
+### Responses
+
+> ✅ HTTP 200 OK
+> 
+> ℹ️ The inference service is up and running.
+> 
+> ```
+> {
+>   "status": "ok"::string
+> }
+> ```
+
+## Send an Image for Inference
+
+### Request
+
+POST `/detect`
+
+#### Request Contents
+
+**Headers**:
+- **`Content-Type: multipart/form-data`**
+
+**Body**:
+- Binary image file on which to perform the inference
+
+### Responses
+
+> ✅ HTTP 200 OK
+> 
+> ℹ️ The inference on the provided image was successful.
+> 
+> ```
+> [
+>   {
+>     "class_no": 0::int,
+>     "class_label": ""::string
+>     "x_center": 0::int,
+>     "y_center": 0::int,
+>     "width": 0::int,
+>     "height": 0::int
+>   },
+>   ...
+> ]
+> ```
+
+> ❌ HTTP 400 BAD REQUEST
+> 
+> ℹ️ The provided image file is invalid.
+>
+> ```
+> {
+>   "error": "error",
+>   "description": "The provided image file is invalid."
+> }
+> ```
