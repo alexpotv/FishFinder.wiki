@@ -32,7 +32,7 @@ POST `/detect`
 - **`Content-Type: multipart/form-data`**
 
 **Body**:
-- Binary image file on which to perform the inference
+- **image_file**: Binary image file on which to perform the inference
 
 ### Responses
 
