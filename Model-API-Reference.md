@@ -60,7 +60,7 @@ POST `/detect`
 >
 > ```
 > {
->   "error": "error",
+>   "error": "INVALID_IMAGE_FILE",
 >   "description": "The provided image file is invalid."
 > }
 > ```
@@ -71,7 +71,7 @@ POST `/detect`
 >
 > ```
 > {
->   "error": "error",
+>   "error": "MULTIPLE_IMAGE_FILES",
 >   "description": "More than one image file was provided."
 > }
 > ```
