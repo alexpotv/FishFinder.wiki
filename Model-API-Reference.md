@@ -64,3 +64,14 @@ POST `/detect`
 >   "description": "The provided image file is invalid."
 > }
 > ```
+
+> ❌ HTTP 400 BAD REQUEST
+> 
+> ℹ️ More than one image file was provided.
+>
+> ```
+> {
+>   "error": "error",
+>   "description": "More than one image file was provided."
+> }
+> ```
