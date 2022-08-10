@@ -51,7 +51,7 @@ POST `/detect`
 >     [
 >       {
 >         "class_no": 0::int,
->         "class_label": ""::string
+>         "confidence": ""::float
 >         "x_center": 0::int,
 >         "y_center": 0::int,
 >         "width": 0::int,
