@@ -83,3 +83,14 @@ POST `/detect`
 >   "description": "More than one image file was provided."
 > }
 > ```
+
+> ❌ HTTP 400 BAD REQUEST
+> 
+> ℹ️ No image file was provided.
+>
+> ```
+> {
+>   "error": "NO_IMAGE_FILE",
+>   "description": "No image file was provided."
+> }
+> ```
