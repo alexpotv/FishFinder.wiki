@@ -41,17 +41,25 @@ POST `/detect`
 > ℹ️ The inference on the provided image was successful.
 > 
 > ```
-> [
->   {
->     "class_no": 0::int,
->     "class_label": ""::string
->     "x_center": 0::int,
->     "y_center": 0::int,
->     "width": 0::int,
->     "height": 0::int
->   },
->   ...
-> ]
+> {
+>   "labels":
+>     {
+>       0: ""::string,
+>       ...
+>     },
+>   "detections":
+>     [
+>       {
+>         "class_no": 0::int,
+>         "class_label": ""::string
+>         "x_center": 0::int,
+>         "y_center": 0::int,
+>         "width": 0::int,
+>         "height": 0::int
+>       },
+>       ...
+>     ]
+> }
 > ```
 
 > ❌ HTTP 400 BAD REQUEST
