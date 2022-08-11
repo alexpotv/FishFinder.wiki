@@ -44,7 +44,7 @@ POST `/detect`
 > {
 >   "labels":
 >     {
->       0: ""::string,
+>       "0": ""::string,
 >       ...
 >     },
 >   "detections":
