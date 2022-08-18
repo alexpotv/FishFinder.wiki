@@ -25,7 +25,12 @@ The interface should **allow for direct interaction with the model**. A user sho
 * Freeze a frame 
 * Perform inference using the model
 * Analyse the results
-  * For now, analysis of the inference results should only consist of drawing the bounding boxes on top of the frame.
+
+#### Result analysis
+
+For each detection of a frame, the user should be able to:
+* View the detection individually on the frame
+* See information about the detection, such as the coordinates, the confidence score and the label
 
 ### User Experience
 
